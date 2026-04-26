@@ -1,0 +1,228 @@
+/* ═══════════════════════════════════════════════════════════
+   AL DARWISH DESIGN SYSTEM — Foundation Tokens
+   A luxury-maison editorial system. Five colours. Two typefaces.
+   Every token documented in README.md.
+   ═══════════════════════════════════════════════════════════ */
+
+:root {
+  /* ── COLOUR (raw) ────────────────────────────────────────── */
+  /* Warm neutrals — paper tones of a Qatari winter evening  */
+  --cream:       #F8F4EE;   /* dominant surface — 85–90% of content */
+  --parchment:   #EDE8DF;   /* alternate table row tint */
+  --linen:       #E2DDD4;   /* deeper paper tone */
+  --faint:       #D8D0C4;   /* hairline rules, table dividers */
+
+  /* Inks — espresso family  */
+  --espresso:    #1A1612;   /* primary text, headlines, closing BG */
+  --mahogany:    #2C2420;   /* deep text alternate */
+  --umber:       #3D3530;   /* darkest line accent */
+
+  /* Grays — warm only, never cool  */
+  --warm-gray:   #8C8680;   /* all body copy */
+  --cool-gray:   #B4B0A8;   /* captions, sources, footer */
+
+  /* Gold — the single accent. Used as ink, never paint.  */
+  --gold:        #A07830;   /* section labels, rules, left borders */
+  --gold-lt:     #C4A060;   /* data numbers in serif */
+  --gold-pale:   #F0E6CC;   /* the one allowed inset background */
+  --gold-rule:   #C8A870;   /* decorative hairline */
+
+  /* Functional — risk register only  */
+  --risk-high:   #8B2020;   /* muted red — HIGH */
+  --risk-med:    #8B5A00;   /* muted amber — MED */
+  --risk-low:    #1A5C44;   /* muted teal — LOW */
+  --do-green:    #2A5F3A;   /* "Always" / Do column header */
+
+  /* ── COLOUR (semantic) ──────────────────────────────────── */
+  --bg:          var(--cream);
+  --bg-alt:      var(--parchment);
+  --bg-dark:     var(--espresso);   /* closing slide only */
+  --bg-inset:    var(--gold-pale);  /* commitment inset only */
+
+  --fg:          var(--espresso);   /* headlines, strong text */
+  --fg-body:     var(--warm-gray);  /* body copy */
+  --fg-muted:    var(--cool-gray);  /* captions, source text */
+  --fg-accent:   var(--gold);       /* section labels, rules */
+  --fg-data:     var(--gold-lt);    /* data numbers */
+  --fg-on-dark:  var(--cream);      /* text on espresso BG */
+
+  --rule-heavy:  0.5px solid var(--gold);    /* section openers */
+  --rule-light:  0.3px solid var(--faint);   /* content dividers */
+  --rule-table:  0.2px solid var(--faint);   /* table rows */
+  --rule-vert:   0.3px solid var(--faint);   /* column dividers */
+
+  /* ── TYPEFACES ──────────────────────────────────────────── */
+  /* High-contrast Didone display serif — the Vogue/Harper's Bazaar
+     voice. Bodoni Moda is the primary; Playfair Display is a Didone-
+     leaning fallback; Didot ships with macOS/iOS. */
+  --serif:  "Bodoni Moda", "Didot", "Playfair Display",
+            "Bodoni 72", "Times New Roman", Georgia, serif;
+  --sans:   "Inter Tight", -apple-system, "Helvetica Neue",
+            Calibri, Arial, sans-serif;
+  --mono:   "JetBrains Mono", "Courier New", ui-monospace, monospace;
+
+  /* Note: Bodoni Moda (Google Fonts) substitutes for Didot — same
+     high-contrast Didone construction, hairline serifs, dramatic
+     thick/thin stroke modulation. Inter Tight substitutes for
+     Calibri / Helvetica Neue. Flagged in README. */
+
+  /* ── TYPE SCALE (raw) ──────────────────────────────────── */
+  --fs-display:  44px;   /* cover title */
+  --fs-masthead: 34px;   /* document masthead */
+  --fs-stat:     30px;   /* data number */
+  --fs-h1:       22px;   /* slide headline, section title */
+  --fs-h2:       16px;   /* sub-headline, closing text */
+  --fs-h3:       13px;   /* principle title */
+  --fs-body:     10px;   /* body copy on spec pages */
+  --fs-body-slide: 9.5px; /* body copy on slides */
+  --fs-label:    8px;    /* section label, eyebrow */
+  --fs-caption:  7.5px;  /* source line */
+  --fs-footer:   6px;    /* footer */
+
+  --lh-tight:    1.1;
+  --lh-headline: 1.25;
+  --lh-body:     1.7;
+  --lh-caption:  1.5;
+
+  --track-eyebrow: 0.22em;   /* ALL-CAPS section labels */
+  --track-label:   0.15em;
+  --track-footer:  0.12em;
+  --track-default: 0;
+
+  /* ── SPACING ────────────────────────────────────────────── */
+  --margin-slide:  44px;   /* inviolable outer margin */
+  --gap-col:       32px;   /* column gap */
+  --gap-content:   24px;   /* block-to-block */
+  --gap-item:      14px;   /* item-to-item */
+  --gap-label:      8px;   /* label → headline */
+  --padding-inset: 14px;   /* inset internal padding */
+
+  /* ── ELEVATION / SHADOW ─────────────────────────────────── */
+  /* This system FORBIDS drop shadows, gradients, glow. Structure
+     comes from hairline rules only. The tokens below exist solely
+     for system completeness — do not use without explicit need. */
+  --shadow-none: none;
+
+  /* ── MOTION ─────────────────────────────────────────────── */
+  --ease:        cubic-bezier(0.4, 0.0, 0.2, 1);   /* slow, deliberate */
+  --dur-fade:    400ms;    /* slide transition */
+  --dur-build:   300ms;    /* element entrance (rare) */
+  --stagger:     80ms;     /* between build steps, max 3 per slide */
+
+  /* ── BORDER RADII ───────────────────────────────────────── */
+  /* The Al Darwish system has NO rounded corners. Every edge is
+     crisp — this is part of the institutional/editorial voice. */
+  --radius-none: 0;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   SEMANTIC CLASSES — copy-paste into any document
+   ═══════════════════════════════════════════════════════════ */
+
+/* Display / masthead */
+.ds-display {
+  font-family: var(--serif);
+  font-size: var(--fs-display);
+  font-style: italic;
+  font-weight: normal;
+  color: var(--fg);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--track-default);
+}
+.ds-masthead {
+  font-family: var(--serif);
+  font-size: var(--fs-masthead);
+  font-style: italic;
+  font-weight: normal;
+  color: var(--fg);
+  line-height: var(--lh-tight);
+}
+
+/* Headings */
+.ds-h1, .ds-headline {
+  font-family: var(--serif);
+  font-size: var(--fs-h1);
+  font-style: italic;
+  font-weight: normal;
+  color: var(--fg);
+  line-height: var(--lh-headline);
+}
+.ds-h2, .ds-subhead {
+  font-family: var(--serif);
+  font-size: var(--fs-h2);
+  font-style: italic;
+  font-weight: normal;
+  color: var(--fg);
+  line-height: var(--lh-headline);
+}
+.ds-h3 {
+  font-family: var(--serif);
+  font-size: var(--fs-h3);
+  font-style: italic;
+  font-weight: normal;
+  color: var(--fg);
+}
+
+/* Section eyebrow / label */
+.ds-eyebrow, .ds-section-label {
+  font-family: var(--sans);
+  font-size: var(--fs-label);
+  font-weight: 600;
+  letter-spacing: var(--track-eyebrow);
+  text-transform: uppercase;
+  color: var(--fg-accent);
+}
+
+/* Body */
+.ds-body, p {
+  font-family: var(--sans);
+  font-size: var(--fs-body);
+  color: var(--fg-body);
+  line-height: var(--lh-body);
+}
+
+/* Data */
+.ds-data, .ds-stat {
+  font-family: var(--serif);
+  font-size: var(--fs-stat);
+  font-weight: normal;
+  color: var(--fg-data);
+  line-height: var(--lh-tight);
+}
+
+/* Caption / source */
+.ds-caption, .ds-source {
+  font-family: var(--sans);
+  font-size: var(--fs-caption);
+  font-style: italic;
+  color: var(--fg-muted);
+  line-height: var(--lh-caption);
+}
+
+/* Footer */
+.ds-footer {
+  font-family: var(--sans);
+  font-size: var(--fs-footer);
+  letter-spacing: var(--track-footer);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+/* Monospace token label */
+.ds-token, code.ds-token {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--fg-accent);
+  letter-spacing: 0.02em;
+}
+
+/* Rules */
+.ds-rule-heavy { border: none; border-top: var(--rule-heavy); }
+.ds-rule-light { border: none; border-top: var(--rule-light); }
+.ds-rule-table { border: none; border-top: var(--rule-table); }
+
+/* Left accent border — insight rows, highlighted items */
+.ds-accent-border {
+  border-left: 2px solid var(--gold);
+  padding-left: var(--padding-inset);
+}
